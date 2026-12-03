@@ -16,6 +16,8 @@ Camera(s) → DeepStream (nvinfer) → detections
                                 Robot: Translation2d[] others = heimdall.robots()
 ```
 
+Detections: https://www.youtube.com/watch?v=6ZMAEld4XBo&t=26s
+
 ## NetworkTables (`/heimdall`)
 
 Robot **publishes** (odometry, every loop):
